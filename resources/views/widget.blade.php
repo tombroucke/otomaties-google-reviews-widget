@@ -1,4 +1,7 @@
 @if ($reviews)
+  @if ($profileUrl)
+    <a href="{{ $profileUrl }}" target="_blank" rel="noopener noreferrer" class="google-reviews-widget__link">
+  @endif
   <div class="google-reviews-widget">
     @if ($displayConfig['show_logo'])
       <div class="google-reviews-widget__logo">
@@ -74,6 +77,9 @@
       </div>
     @endif
   </div>
+  @if ($profileUrl)
+    </a>
+  @endif
 @else
   <div class="google-reviews-widget google-reviews-widget--no-data">
     <p>No review data available. Please run: <code>wp acorn google-reviews:fetch</code></p>

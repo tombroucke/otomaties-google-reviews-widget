@@ -31,6 +31,7 @@ class GoogleReviewsComposer
             'reviews' => $reviews,
             'displayConfig' => $displayConfig,
             'stars' => $stars,
+            'profileUrl' => config('otomaties-google-reviews-widget.profile_url'),
         ]);
     }
 }
