@@ -31,17 +31,33 @@
     @if ($displayConfig['show_stars'])
       <div class="google-reviews-widget__stars">
         @for ($i = 0; $i < $stars['full']; $i++)
-          <span class="star star--full">★</span>
+          <span class="star star--full">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#FBBC04"/>
+            </svg>
+          </span>
         @endfor
 
         @if ($stars['half'])
           <span class="star star--half">
-            <span class="star-half-filled">★</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="half-star-gradient">
+                  <stop offset="50%" stop-color="#FBBC04"/>
+                  <stop offset="50%" stop-color="#E0E0E0"/>
+                </linearGradient>
+              </defs>
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="url(#half-star-gradient)"/>
+            </svg>
           </span>
         @endif
 
         @for ($i = 0; $i < $stars['empty']; $i++)
-          <span class="star star--empty">☆</span>
+          <span class="star star--empty">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#E0E0E0"/>
+            </svg>
+          </span>
         @endfor
       </div>
     @endif
