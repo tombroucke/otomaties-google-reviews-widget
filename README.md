@@ -94,6 +94,10 @@ The config file (`config/otomaties-google-reviews-widget.php`) allows you to cus
 [google_reviews_widget]
 ```
 
+**Using the block:**
+
+When [ACF Composer](https://github.com/Log1x/acf-composer) is installed, a **Google Reviews Widget** block is registered automatically. The widget can be aligned left, center or right using the block toolbar's text alignment control.
+
 **Using Blade:**
 
 ```blade

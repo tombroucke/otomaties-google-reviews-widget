@@ -48,6 +48,11 @@ class GoogleReviewsWidgetServiceProvider extends ServiceProvider
         // Register view composers
         View::composer('GoogleReviewsWidget::widget', GoogleReviewsComposer::class);
 
+        // Register ACF blocks
+        if ($this->app->bound('AcfComposer')) {
+            $this->app->make('AcfComposer')->registerPlugin(dirname(__DIR__), __NAMESPACE__);
+        }
+
         // Register commands
         $this->commands([
             GoogleReviewsWidgetCommand::class,

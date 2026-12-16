@@ -28,6 +28,9 @@
       }
     }
   },
+  "suggest": {
+    "log1x/acf-composer": "Required to use the Google Reviews Widget block (^3.0)"
+  },
   "require-dev": {
     "laravel/pint": "^1.27"
   }
